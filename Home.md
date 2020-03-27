@@ -14,7 +14,3 @@ Tomcat - https://tomcat.apache.org/download-80.cgi
 Git - https://git-scm.com/download/win
 
 Tutorial korzystania z Gita - https://www.youtube.com/playlist?list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH&fbclid=IwAR1Z5mB1jGQJIAVldF1JssoYuqhNO4gXtFsjh74VCq8b49NYwpUmWUGWPyE
-
-Tworzenie projektu w vs code - https://www.youtube.com/watch?v=5mpHejytgFE&fbclid=IwAR3ORvIFKyuV4Dwh3gTsT5hYOvzojbsJX3gw5FwaDvRwhOe91ZXCVEetBX4
-
-Maven Web Vs Code - https://www.youtube.com/watch?v=23rN0oDdOKg&list=PLGxZ4Rq3BOBqLCGkhtvD7-NVtx2J4VoUj&index=2
