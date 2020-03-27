@@ -14,3 +14,4 @@ Tomcat - https://tomcat.apache.org/download-80.cgi
 Git - https://git-scm.com/download/win
 
 Tutorial korzystania z Gita - https://www.youtube.com/playlist?list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH&fbclid=IwAR1Z5mB1jGQJIAVldF1JssoYuqhNO4gXtFsjh74VCq8b49NYwpUmWUGWPyE
+ 
