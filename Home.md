@@ -14,4 +14,10 @@ Tomcat - https://tomcat.apache.org/download-80.cgi
 Git - https://git-scm.com/download/win
 
 Tutorial korzystania z Gita - https://www.youtube.com/playlist?list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH&fbclid=IwAR1Z5mB1jGQJIAVldF1JssoYuqhNO4gXtFsjh74VCq8b49NYwpUmWUGWPyE
+
+React w 60 min - https://www.youtube.com/watch?v=Qz7swLxNS0Y
+
+Spoko filmik o WebRTC - https://www.youtube.com/watch?v=h2WkZ0h0-Rc&feature=share&fbclid=IwAR29CM3TtKegNlxL5cGgS4CfHxkgNkJPt4IEsDcnAK-hPSjV-3DAUsZQu7k
+
+Szybki filmik o webrtc(ale pierwszy pewnie wykorzystamy) - https://www.youtube.com/watch?v=ieBtXwHvoNk
  
