@@ -20,4 +20,5 @@ React w 60 min - https://www.youtube.com/watch?v=Qz7swLxNS0Y
 Spoko filmik o WebRTC - https://www.youtube.com/watch?v=h2WkZ0h0-Rc&feature=share&fbclid=IwAR29CM3TtKegNlxL5cGgS4CfHxkgNkJPt4IEsDcnAK-hPSjV-3DAUsZQu7k
 
 Szybki filmik o webrtc(ale pierwszy pewnie wykorzystamy) - https://www.youtube.com/watch?v=ieBtXwHvoNk
- 
+
+Sposób w jaki zrobiliśmy WebRtc - https://www.scaledrone.com/blog/webrtc-tutorial-simple-video-chat/
