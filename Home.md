@@ -21,4 +21,6 @@ Spoko filmik o WebRTC - https://www.youtube.com/watch?v=h2WkZ0h0-Rc&feature=shar
 
 Szybki filmik o webrtc(ale pierwszy pewnie wykorzystamy) - https://www.youtube.com/watch?v=ieBtXwHvoNk
 
-Sposób w jaki zrobiliśmy WebRtc - https://www.scaledrone.com/blog/webrtc-tutorial-simple-video-chat/
+Sposób w jaki zrobiliśmy WebRtc - https://www.scaledrone.com/blog/webrtc-tutorial-simple-video-chat
+
+Dostosowanie przeglądarki Chrome do korzystania z łącza LAN z możliwością udostępniania video oraz mikrofonu, zamiana stron niebezpiecznych na bezpieczne - https://medium.com/@Carmichaelize/enabling-the-microphone-camera-in-chrome-for-local-unsecure-origins-9c90c3149339
